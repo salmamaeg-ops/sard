@@ -1,0 +1,33 @@
+:root {
+  --primary: #3D5B42;         /* أخضر زيتوني هادئ / مريمي مطفأ */
+  --primary-soft: #527357;    /* درجة زيتونية أفتح للتحويم */
+  --primary-tint: #EBF0EB;    /* مسحة مريمية ناعمة */
+  --secondary: #EDE4D5;       /* بيج لاتيه دافئ */
+  --secondary-deep: #DFD2BC;  /* بيج لاتيه أعمق للحدود */
+  --accent: #8E6530;          /* بني دافئ / ذهبي خافت */
+  --accent-light: #B28546;    /* ذهبي خافت للتحويم */
+  --bg-page: #FAF7F2;         /* سكري فاتح للخلفيات */
+  --bg-surface: #FFFFFF;      /* أبيض دافئ للبطاقات */
+  --text-main: #2B1A0E;       /* بني غامق للنصوص */
+  --text-muted: #5F5044;      /* بني متوسط هادئ */
+}
+
+body {
+  font-family: "Tajawal", sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+h1, h2, h3, h4, .brand-title, .heading-font {
+  font-family: "Reem Kufi", sans-serif;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.quran-verse {
+  font-family: "Amiri Quran", serif;
+  color: var(--primary);
+  background-color: var(--secondary);
+  border-right: 4px solid var(--accent);
+}
+```[cite: 38]
